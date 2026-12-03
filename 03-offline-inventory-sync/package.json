@@ -1,0 +1,25 @@
+{
+  "name": "offline-inventory-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Field inventory app that keeps working with no signal and merges cleanly when it comes back.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/run.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@reduxjs/toolkit": "^2.2.7",
+    "react-redux": "^9.1.2",
+    "@supabase/supabase-js": "^2.45.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "engines": { "node": ">=18" }
+}
